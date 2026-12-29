@@ -147,6 +147,7 @@ const HeightTableEntry __data[] =
     [SPECIES_GYARADOS] = { 6, 6, 0, 0 },
     [SPECIES_LAPRAS] = { 4, 4, 9, 9 },
     [SPECIES_DITTO] = { -1, 22, -1, 25 },
+    [SPECIES_GENESIS_DITTO] = { -1, 22, -1, 25 },
     [SPECIES_EEVEE] = { 13, 13, 18, 18 },
     [SPECIES_VAPOREON] = { 6, 6, 18, 18 },
     [SPECIES_JOLTEON] = { 7, 7, 16, 16 },

@@ -137,6 +137,7 @@ u8 gIconPalTable[] = {
     [SPECIES_GYARADOS]         = 0,
     [SPECIES_LAPRAS]           = 2,
     [SPECIES_DITTO]            = 2,
+    [SPECIES_GENESIS_DITTO]    = 2,
     [SPECIES_EEVEE]            = 2,
     [SPECIES_VAPOREON]         = 0,
     [SPECIES_JOLTEON]          = 2,

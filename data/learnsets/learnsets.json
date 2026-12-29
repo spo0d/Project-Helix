@@ -23257,6 +23257,17 @@
     "EggMoves": [],
     "TutorMoves": []
   },
+  "SPECIES_GENESIS_DITTO": {
+    "LevelMoves": [
+      {
+        "Level": 1,
+        "Move": "MOVE_TRANSFORM"
+      }
+    ],
+    "MachineMoves": [],
+    "EggMoves": [],
+    "TutorMoves": []
+  },
   "SPECIES_EEVEE": {
     "LevelMoves": [
       {

@@ -139,6 +139,7 @@ const u16 UNUSED HiddenAbilityTable[] =
     [SPECIES_GYARADOS                    ] = ABILITY_MOXIE,
     [SPECIES_LAPRAS                      ] = ABILITY_HYDRATION,
     [SPECIES_DITTO                       ] = ABILITY_IMPOSTER,
+    [SPECIES_GENESIS_DITTO                       ] = ABILITY_IMPOSTER,
     [SPECIES_EEVEE                       ] = ABILITY_ANTICIPATION,
     [SPECIES_EEVEE_PARTNER               ] = ABILITY_ANTICIPATION,
     [SPECIES_VAPOREON                    ] = ABILITY_HYDRATION,
